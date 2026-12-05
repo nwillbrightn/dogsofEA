@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Nested scratch folder (do not track)
+/dogsofea/
+
+# Environment files (keep *.example tracked)
+.env
+.env.local
+.env.production
+.env.*.local
+!.env.example
+!.env.local.example
+!.env.production.example
+
+# Logs & Editor
+npm-debug.log*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

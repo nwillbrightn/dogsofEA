@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment & secret files (never commit real credentials)
+.env
+.env.local
+.env.production
+.env.*.local
+!.env.example
+!.env.local.example
+!.env.production.example
+
+# Local databases & runtime storage
+*.db
+*.sqlite
+*.sqlite3
+storage/logs/*.log
+storage/uploads/*
+!storage/logs/.gitkeep
+!storage/uploads/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
